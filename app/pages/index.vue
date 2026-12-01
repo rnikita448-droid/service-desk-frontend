@@ -46,8 +46,8 @@ const login = async () => {
       },
       body: new URLSearchParams({
         grant_type: 'password',
-        client_id: '01a1e454-193f-7656-8911-10bc538c4022',
-        client_secret: '6F8TbtOBqdR3KB3kx80yCmpoDahncQ4dg6TovHo2',
+        client_id: '01a1e53f-e336-7ba1-8617-34be3aba36c6',
+        client_secret: '1cit4FDjZxhYibCroAMo3DKQ97IQnNO7KPtLITSl',
         username: email.value,
         password: password.value,
         scope: ''
